@@ -1,3 +1,9 @@
 node_modules
 .env
 *-firebase-adminsdk-*.json
+# Google Cloud credentials
+firebase-service-account.json
+*service-account*.json
+# Google Cloud credentials
+firebase-service-account.json
+*service-account*.json
