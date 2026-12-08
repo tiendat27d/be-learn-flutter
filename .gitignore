@@ -7,3 +7,6 @@ firebase-service-account.json
 # Google Cloud credentials
 firebase-service-account.json
 *service-account*.json
+
+firebase-service-account.json
+*service-account*.json
