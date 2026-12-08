@@ -1,5 +1,6 @@
 {
   "plantuml.commandArgs": [],
   "plantuml.includepaths": ["docs/uml", "docs/uml/erd"],
-  "plantuml.graphvizDot": "/usr/local/bin/dot"
+  "plantuml.graphvizDot": "/usr/local/bin/dot",
+  "liveServer.settings.port": 5501
 }
